@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My S3 Static Site</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; padding: 4rem; text-align: center; }
+    header { margin-bottom: 2rem; }
+    code { background:#f3f4f6; padding: .25rem .5rem; border-radius:4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to my S3 Static Site</h1>
+    <p>Deployed from GitHub repository <code>aws-s3-static-site</code>.</p>
+  </header>
+
+  <main>
+    <p>Replace this page with your site content. To get started:</p>
+    <ol>
+      <li>Upload this file to your S3 bucket configured for static website hosting.</li>
+      <li>Ensure the bucket policy allows public read (or use CloudFront).</li>
+      <li>Update with your content and assets.</li>
+    </ol>
+  </main>
+
+  <footer style="margin-top:2rem;color:#6b7280;">
+    <small>Created by (your GitHub username)</small>
+  </footer>
+</body>
+</html>
